@@ -1,47 +1,56 @@
 # Computer Engineering at IASBS
 
-**My Academic Journey | 2026 – 2030**
+**Undergraduate Academic Portfolio | 2026–2030**
 
-Welcome to my academic documentation repository.
+Welcome to my academic documentation repository for the B.Sc. in Computer Engineering at the **Institute for Advanced Studies in Basic Sciences (IASBS), Zanjan, Iran**.
 
-This repository documents my undergraduate journey in Computer Engineering at the **Institute for Advanced Studies in Basic Sciences (IASBS), Zanjan, Iran**.
+This repository is a long-term record of my undergraduate learning journey. It will be updated throughout the degree with personal notes, exercises, assignments, projects, technical experiments, and research activities.
 
-## 🎯 Purpose
+## Purpose
 
-The goal of this repository is to maintain a structured and continuously updated record of my academic progress, including:
+- Document university coursework and learning progress.
+- Keep organized notes and solutions for future reference.
+- Build practical projects alongside academic study.
+- Track technical skills, research interests, and achievements.
+- Maintain a public portfolio that demonstrates learning through evidence.
 
-- University coursework and lecture notes
-- Programming assignments and problem-solving
-- Practical projects and implementations
-- Computer science concepts and technical experiments
-- Research activities and academic achievements
-
-## 📚 Academic Structure
+## Academic Progress
 
 | Academic Year | Status |
 |---|---|
-| First Year | In Progress |
-| Second Year | Upcoming |
-| Third Year | Upcoming |
-| Fourth Year | Upcoming |
+| First Year | In progress |
+| Second Year | Planned |
+| Third Year | Planned |
+| Fourth Year | Planned |
 
-## 🛠️ Areas of Learning
+## Repository Structure
 
-- Mathematics & Discrete Mathematics
-- Programming & Software Development
-- Data Structures & Algorithms
-- Computer Systems & Architecture
-- Artificial Intelligence & Machine Learning
-- Computer Science Research
+```text
+First-Year/
+  Semester-01/
+  Semester-02/
+Second-Year/
+Third-Year/
+Fourth-Year/
+Personal-Projects/
+Research/
+Resources/
+_templates/
+```
 
-## 📈 Philosophy
+## Documentation Principles
 
-Learn → Practice → Build → Document → Improve
+1. Write original explanations in my own words.
+2. Include code, outputs, and a short explanation where appropriate.
+3. Record sources and references.
+4. Never publish passwords, private class links, personal data, or restricted course material.
+5. Respect instructors' and authors' copyright and course policies.
+6. Clearly identify individual contributions to group projects.
 
-This repository will evolve throughout my undergraduate studies.
+## Learning Cycle
 
-**One degree. Four years. A documented journey.**
+**Learn → Practice → Build → Document → Improve**
 
 ---
 
-*Maintained by [ARS6666](https://github.com/ARS6666)*
+Maintained by [ARS6666](https://github.com/ARS6666).
