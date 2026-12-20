@@ -1,308 +1,268 @@
-# Calculus I — Session 01
-## Foundations of Real Numbers and Set Properties
+# General Mathematics I — Session 01
 
-### 1. Number Systems
+## Topics Covered
 
-Number systems are mathematical sets used to represent different types of numbers.
+- Number Systems
+- Closure Property
+- Rational and Irrational Numbers
+- Density of Sets
+- Completeness Property
+- Upper and Lower Bounds
+- Supremum and Infimum
+- Maximum and Minimum
+- Countability of Sets
 
-The main number systems are:
+---
 
-| Symbol | Name | Description |
-|---|---|---|
-| \(\mathbb{N}\) | Natural Numbers | Counting numbers |
-| \(\mathbb{Z}\) | Integers | Positive numbers, negative numbers, and zero |
-| \(\mathbb{Q}\) | Rational Numbers | Numbers expressible as a fraction of two integers |
-| \(\mathbb{R}\) | Real Numbers | Rational and irrational numbers |
+## 1. Number Systems
 
-Their inclusion relationship is:
+Number systems are mathematical sets used to classify different types of numbers.
 
-\[
-\mathbb{N}\subset\mathbb{Z}\subset\mathbb{Q}\subset\mathbb{R}
-\]
+- **Natural Numbers (N):** Counting numbers.
+- **Integers (Z):** Positive numbers, negative numbers, and zero.
+- **Rational Numbers (Q):** Numbers that can be expressed as a fraction of two integers.
+- **Real Numbers (R):** All rational and irrational numbers.
 
-### 2. Closure Property
+The inclusion relationship is:
 
-A set is closed under a mathematical operation if performing that operation on elements of the set always produces another element of the same set.
+`N ⊆ Z ⊆ Q ⊆ R`
 
-For example, integers are closed under addition, subtraction, and multiplication.
+## 2. Closure Property
 
-However, they are not closed under division.
+A set is closed under an operation if applying that operation to elements of the set always produces another element of the same set.
 
-\[
-3\div 2=\frac{3}{2}\notin\mathbb{Z}
-\]
+For example, integers are closed under:
 
-This limitation motivates the introduction of rational numbers.
+- Addition
+- Subtraction
+- Multiplication
 
-### 3. Rational Numbers (\(\mathbb{Q}\))
-
-A rational number is any number that can be expressed as:
-
-\[
-\frac{a}{b},\quad a,b\in\mathbb{Z},\quad b\neq0
-\]
-
-The rational numbers are closed under addition, subtraction, multiplication, and division by nonzero rational numbers.
-
-### 4. Irrational Numbers
-
-Irrational numbers cannot be expressed as a ratio of two integers.
-
-Their decimal expansions are infinite and non-repeating.
-
-Examples include:
-
-\[
-\sqrt{2},\quad \sqrt{3},\quad \pi,\quad e
-\]
-
-#### Proof: \(\sqrt{2}\) Is Irrational
-
-Assume, for contradiction, that:
-
-\[
-\sqrt{2}=\frac{a}{b}
-\]
-
-where \(a\) and \(b\) are relatively prime integers and \(b\neq0\).
-
-Squaring both sides:
-
-\[
-2=\frac{a^2}{b^2}
-\]
-
-Therefore:
-
-\[
-a^2=2b^2
-\]
-
-Thus, \(a^2\) is even, meaning \(a\) must also be even.
-
-Let \(a=2k\). Substituting:
-
-\[
-4k^2=2b^2
-\]
-
-\[
-b^2=2k^2
-\]
-
-Therefore, \(b\) is also even.
-
-This contradicts the assumption that \(a\) and \(b\) are relatively prime.
-
-Hence:
-
-\[
-\boxed{\sqrt{2}\notin\mathbb{Q}}
-\]
-
-### 5. Density of Sets
-
-A set \(A\) is dense in \(\mathbb{R}\) if between every two distinct real numbers, there exists at least one element of \(A\).
-
-Formally:
-
-\[
-\forall a,b\in\mathbb{R},\ a<b
-\]
-
-There exists \(x\in A\) such that:
-
-\[
-a<x<b
-\]
-
-Examples:
-
-- Rational numbers are dense in real numbers.
-- Irrational numbers are dense in real numbers.
-- Integers are not dense in real numbers.
-
-### 6. Completeness Property (Axiom of Completeness)
-
-The completeness property states:
-
-Every nonempty subset of real numbers that is bounded above has a least upper bound (supremum) in \(\mathbb{R}\).
-
-This property distinguishes real numbers from rational numbers.
-
-Consider:
-
-\[
-A=\{x\in\mathbb{Q}:x>0,\ x^2<2\}
-\]
-
-The least upper bound of this set in the real numbers is:
-
-\[
-\sup A=\sqrt{2}
-\]
-
-However:
-
-\[
-\sqrt{2}\notin\mathbb{Q}
-\]
-
-Therefore, this set has no supremum in \(\mathbb{Q}\).
-
-### 7. Upper and Lower Bounds
-
-**Upper Bound:**
-
-A number \(M\) is an upper bound of a set \(A\) if:
-
-\[
-x\leq M,\quad \forall x\in A
-\]
-
-**Lower Bound:**
-
-A number \(m\) is a lower bound of a set \(A\) if:
-
-\[
-m\leq x,\quad \forall x\in A
-\]
-
-A set is bounded if it has both an upper bound and a lower bound.
-
-### 8. Supremum and Infimum
-
-**Supremum (Least Upper Bound):**
-
-The smallest upper bound of a set.
-
-\[
-\sup A
-\]
-
-**Infimum (Greatest Lower Bound):**
-
-The largest lower bound of a set.
-
-\[
-\inf A
-\]
+However, integers are not closed under division.
 
 Example:
 
-\[
-A=(2,8)
-\]
+`3 / 2 = 1.5`
+
+Since 1.5 is not an integer, the integers are not closed under division.
+
+This motivates the introduction of rational numbers.
+
+## 3. Rational Numbers (Q)
+
+A rational number is any number that can be written as:
+
+`a / b`
+
+Where:
+- a and b are integers.
+- b is not zero.
+
+Examples:
+
+`1/2, -3/4, 5, 0`
+
+Rational numbers are closed under addition, subtraction, multiplication, and division by nonzero rational numbers.
+
+## 4. Irrational Numbers
+
+Irrational numbers cannot be expressed as a fraction of two integers.
+
+Their decimal expansions are infinite and non-repeating.
+
+Examples:
+
+- √2
+- √3
+- π
+- e
+
+### Proof: √2 Is Irrational
+
+Assume that √2 is rational.
 
 Then:
 
-\[
-\inf A=2
-\]
+`√2 = a / b`
 
-\[
-\sup A=8
-\]
+Where a and b are relatively prime integers and b ≠ 0.
+
+Squaring both sides:
+
+`2 = a² / b²`
+
+Therefore:
+
+`a² = 2b²`
+
+This means a² is even, so a must also be even.
+
+Let:
+
+`a = 2k`
+
+Substituting:
+
+`4k² = 2b²`
+
+Therefore:
+
+`b² = 2k²`
+
+This means b is also even.
+
+Thus, both a and b are divisible by 2, contradicting the assumption that they are relatively prime.
+
+Therefore:
+
+**√2 is irrational.**
+
+## 5. Density of Sets
+
+A set A is dense in the real numbers if there is at least one element of A between any two distinct real numbers.
+
+Examples:
+
+- Rational numbers are dense in the real numbers.
+- Irrational numbers are dense in the real numbers.
+- Integers are not dense in the real numbers.
+
+For example, between 1 and 2, there are infinitely many rational numbers.
+
+`1 < 3/2 < 2`
+
+## 6. Completeness Property
+
+The completeness property states:
+
+Every nonempty subset of real numbers that is bounded above has a least upper bound (supremum) in the real numbers.
+
+This property distinguishes real numbers from rational numbers.
+
+Consider the set:
+
+`A = {x ∈ Q | x > 0 and x² < 2}`
+
+Its supremum in the real numbers is:
+
+`sup(A) = √2`
+
+However, √2 is not rational.
+
+Therefore, this set does not have a supremum in the rational numbers.
+
+## 7. Upper and Lower Bounds
+
+**Upper Bound**
+
+A number M is an upper bound of a set if it is greater than or equal to every element of that set.
+
+**Lower Bound**
+
+A number m is a lower bound of a set if it is less than or equal to every element of that set.
+
+A set is bounded if it has both an upper bound and a lower bound.
+
+Example:
+
+`A = {1, 2, 3, 4, 5}`
+
+- 5 is an upper bound.
+- 10 is also an upper bound.
+- 1 is a lower bound.
+- 0 is also a lower bound.
+
+A set can have infinitely many upper and lower bounds.
+
+## 8. Supremum and Infimum
+
+**Supremum (sup)**
+
+The smallest upper bound of a set.
+
+**Infimum (inf)**
+
+The greatest lower bound of a set.
+
+Example:
+
+`A = (2, 8)`
+
+- Supremum = 8
+- Infimum = 2
 
 Neither 2 nor 8 belongs to the set.
 
-### 9. Maximum and Minimum
+## 9. Maximum and Minimum
 
-**Maximum:**
+**Maximum (max)**
 
-The greatest element of a set, provided it belongs to the set.
+The greatest element that actually belongs to the set.
 
-\[
-\max A=M
-\]
+**Minimum (min)**
 
-**Minimum:**
-
-The smallest element of a set, provided it belongs to the set.
-
-\[
-\min A=m
-\]
+The smallest element that actually belongs to the set.
 
 Example 1:
 
-\[
-A=\{1,2,3,4,5\}
-\]
+`A = {1, 2, 3, 4, 5}`
 
-\[
-\max A=5,\quad \min A=1
-\]
+- Maximum = 5
+- Minimum = 1
 
 Example 2:
 
-\[
-A=(0,5)
-\]
+`A = (0, 5)`
 
-\[
-\sup A=5,\quad \inf A=0
-\]
-
-This set has neither a maximum nor a minimum.
+- Supremum = 5
+- Infimum = 0
+- Maximum does not exist.
+- Minimum does not exist.
 
 Important relationships:
 
-\[
-\max A=\sup A
-\]
+- If a maximum exists, it equals the supremum.
+- If a minimum exists, it equals the infimum.
 
-when the maximum exists, and:
-
-\[
-\min A=\inf A
-\]
-
-when the minimum exists.
-
-### 10. Countability of Sets
+## 10. Countability of Sets
 
 A set is countable if it is finite or if its elements can be placed in one-to-one correspondence with the natural numbers.
 
 **Countably Infinite Sets:**
 
-- Natural numbers \(\mathbb{N}\)
-- Integers \(\mathbb{Z}\)
-- Rational numbers \(\mathbb{Q}\)
+- Natural numbers (N)
+- Integers (Z)
+- Rational numbers (Q)
 
-For example, even natural numbers are countable because:
+For example, the positive even integers are countable because each natural number can be matched with an even number using:
 
-\[
-f(n)=2n
-\]
+`f(n) = 2n`
 
 **Uncountable Sets:**
 
-- Real numbers \(\mathbb{R}\)
+- Real numbers (R)
 - Irrational numbers
 
 The real numbers cannot be placed in one-to-one correspondence with the natural numbers.
 
-### 11. Summary Table
+---
 
-| Concept | Definition |
-|---|---|
-| Closure | Results remain inside the set |
-| Rational Numbers | Numbers expressible as fractions |
-| Irrational Numbers | Numbers not expressible as fractions |
-| Density | An element exists between any two distinct real numbers |
-| Completeness | Every nonempty upper-bounded real set has a supremum |
-| Upper Bound | A number greater than or equal to every element |
-| Lower Bound | A number less than or equal to every element |
-| Supremum | Least upper bound |
-| Infimum | Greatest lower bound |
-| Maximum | Greatest element belonging to the set |
-| Minimum | Smallest element belonging to the set |
-| Countability | Finite or enumerable by natural numbers |
+## Session Summary
+
+In this session, we studied the foundations of real numbers and important properties of mathematical sets.
+
+Key concepts:
+
+1. Closure
+2. Rational and irrational numbers
+3. Density
+4. Completeness
+5. Upper and lower bounds
+6. Supremum and infimum
+7. Maximum and minimum
+8. Countability
 
 ---
 
-**End of Session 01**
-
-*Course: Calculus I*  
-*Topic: Foundations of Real Numbers and Set Properties*
+**Course:** General Mathematics I  
+**Session:** 01  
+**Repository:** IASBS Computer Engineering
